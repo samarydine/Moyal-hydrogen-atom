@@ -1,4 +1,4 @@
-```SUPPLEMENTARY MATERIAL
+SUPPLEMENTARY MATERIAL
 "The hydrogen atom and central potentials written as oscillators"
 D. Ousmane Samary
 
@@ -18,4 +18,4 @@ Needs Python 3 with numpy, scipy, sympy and mpmath.
 Tested with numpy 2.5.3, scipy 1.18.1 and sympy 1.14.0.
 
 Names in the programs: u and v stand for y^1 and y^2. The comments and
-messages are in French.'''
+messages are in French.
